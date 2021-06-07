@@ -1,4 +1,4 @@
-- [[Inicio]] = [link to page](
+- [[Inicio]] = [link to page](home)
 - [[Agricultura]]
   - [[a]]
 - [[Pecuária]]
