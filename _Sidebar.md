@@ -1,4 +1,4 @@
-= [Inicio](home)
+[Inicio](home)
 - [[Agricultura]]
   - [[a]]
 - [[Pecuária]]
