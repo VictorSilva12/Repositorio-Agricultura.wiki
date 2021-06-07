@@ -1,5 +1,5 @@
 [Inicio](home)
-- [[Agricultura]]
+- [Agricultura]
   - [[a]]
 - [[Pecuária]]
   - [[a]]
