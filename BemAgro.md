@@ -5,6 +5,6 @@ A [BemAgro](https://bemagro.com/) foi fundada em 2017 com objetivo de ajudar as 
 A BemAgro é uma plataforma inteligente de processamento de imagens que utiliza inteligência artificial e visão computacional para o monitoramento de lavouras.
 
 # Utilização
-Primeiro realizar a demarcação da área a ser analisada através de imagens de satélite ou com a utilização de drones. A plataforma obtém os dados via satélite ou realiza o processamento das imagens capturadas pelos drones. Após a captura são disponibilizados relatórios e projetos de acordo com a definição da lavoura selecionada.
+Primeiro deve ser realizado a demarcação da área que deverá ser monitorada e escolher como a captura de imagens será realizada. A plataforma obtém os dados via satélite ou realiza o processamento de imagens capturadas por drones. Após a captura todas as imagens são processadas e são disponibilizados relatórios e projetos de acordo com a definição da lavoura selecionada.
 
 A BemAgro disponibiliza um período de testes da plataforma para avaliação e pode ser contratada diretamento pelo site através de três planos disponíveis.
