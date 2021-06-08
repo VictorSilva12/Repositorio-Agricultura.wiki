@@ -9,3 +9,4 @@ Durante a ordenha, o leite é monitorado continuamente, proporcionando informaç
 ![](https://www.ugaatbouwen.com/sites/default/files/Lely__Lely-Astronaut-A5---Free-pic---Double-side-1024px-%281%29_0.jpg)
 
 # Utilização
+É preciso somente direcionar a vaca ao robô que possui sensores que identifica presença, após isso cuida da higienização e da ordenha da vaca.
