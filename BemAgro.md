@@ -1,5 +1,10 @@
 # Empresa Desenvolvedora
+A [BemAgro](https://bemagro.com/) foi fundada em 2017 com objetivo de ajudar as pessoas a produzir mais com menos através do uso da inteligência artificial e visão computacional na agricultura. A missão da BemAgro é oferecer soluções acessíveis de imagem através de inteligência artificial para promover uma agricultura mais produtiva e sustentável.
 
 # Tecnologia
+A BemAgro é uma plataforma inteligente de processamento de imagens que utiliza inteligência artificial e visão computacional para o monitoramento de lavouras.
 
 # Utilização
+Primeiro realizar a demarcação da área a ser analisada através de imagens de satélite ou com a utilização de drones. A plataforma obtém os dados via satélite ou realiza o processamento das imagens capturadas pelos drones. Após a captura são disponibilizados relatórios e projetos de acordo com a definição da lavoura selecionada.
+
+A plataforma disponibiliza um período de testes para avaliação e pode ser contratada diretamento pelo site.
