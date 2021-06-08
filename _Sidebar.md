@@ -1,5 +1,5 @@
 - [Inicio](home)
 - [Agricultura]()
-  - [BemAgro](bem_agro)
+  - [BemAgro](BemAgro)
 - [Pecuária]()
   - [CountThings](CountThings)
