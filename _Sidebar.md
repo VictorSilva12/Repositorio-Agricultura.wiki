@@ -3,7 +3,7 @@
   - [BemAgro](BemAgro)
   - [Agras T20](AgrasT20)
   - [Axial Flow 250 Case IH](Axial_Flow_250_Case_IH)
-  - [AutoTrac Controller 300](AutoTrac_Controller_300)
+  - [HortiBot](HortiBot)
 - [Pecuária]()
   - [CountThings](CountThings)
   - [Lely Astronaut](LelyAstronaut)
