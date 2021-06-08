@@ -1,6 +1,7 @@
 - [Inicio](home)
 - [Agricultura]()
   - [BemAgro](BemAgro)
+  - [Agras T20](Agras T20)
 - [Pecuária]()
   - [CountThings](CountThings)
   - [Lely Astronaut](LelyAstronaut)
