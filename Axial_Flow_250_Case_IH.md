@@ -6,4 +6,6 @@ A colheitadeira Axial-Flow Série 250 Automation é equipada com o AFS Harvest C
 
 O AFS Harvest Command Automation disponibiliza 4 modos de operação: desempenho balanceado; qualidade de grãos; rendimento máximo e rendimento fixo. Cada modo de colheita proporciona análises instantâneas e mais facilidade de operação, de acordo com a auto ajuste da máquina para encontrar o ponto ótimo em cada situação diferente.
 ![](https://axialflow.com.br/img/axialDesktop.jpg)
+
 # Utilização
+Utilizada na colheita, de forma autônoma, eliminando ou diminuindo o trabalho do operador da maquina agrícola. 
