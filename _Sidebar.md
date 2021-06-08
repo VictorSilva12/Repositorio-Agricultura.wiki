@@ -1,6 +1,6 @@
 - [Inicio](home)
 - [Agricultura]()
-  - [Inteligência Artificial]
+  - [Inteligência Artificial]()
     - [BemAgro](BemAgro)
 - [Pecuária]()
   - [CountThings](CountThings)
