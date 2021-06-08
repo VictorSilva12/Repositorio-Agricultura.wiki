@@ -8,7 +8,8 @@ A tecnologia funciona da seguinte maneira: o usuário seleciona ou captura uma f
 
 ![](https://www.comprerural.com/wp-content/uploads/2019/09/app-conta-o-gado-em-video.jpeg)
 
-
-Leia mais em: https://www.comprerural.com/chega-ao-brasil-app-de-contagem-de-gado/
+O software possui um recurso de criar formulários personalizados, de modo que você pode incluir o nome do operador, qual a fazenda, qual o número do mangueiro, qual a raça do gado que está sendo contado, além de data, hora e até localização por GPS. Esse formulário pode ser salvo em planilhas que poderão organizar todas as informações obtidas nas contagens feitas.
 
 # Utilização
+A ferramenta pode ser utilizada para a contagem de diversas coisas como toras de madeira, tubos de plásticos, vergalhões e no caso da pecuária a contagem de bovinos. 
+
