@@ -12,4 +12,4 @@ Foram encontradas diversas tecnologias que auxiliam no trabalho rural, podendo s
 * Uso de drones para a contagem do rebanho.
 * Utilização de drones para mapeamento e acompanhamento das lavouras.
 * Uso de tratores autônomos.
-* Utilização de drones para o controle de pragas agrícolas (pulverização de agrícola).
+* Utilização de drones para o controle de pragas agrícolas (pulverização agrícola).
