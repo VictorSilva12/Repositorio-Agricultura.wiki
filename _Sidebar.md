@@ -4,6 +4,7 @@
   - [Agras T20](AgrasT20)
   - [Axial Flow 250 Case IH](Axial_Flow_250_Case_IH)
   - [ARA](ARA)
+  - [AVO](AVO)
 - [Pecuária]()
   - [CountThings](CountThings)
   - [Lely Astronaut](LelyAstronaut)
