@@ -6,6 +6,6 @@ O sistema de ordenha robotizada Lely Astronaut foi projetado para melhorar a sa�
 
 Durante a ordenha, o leite é monitorado continuamente, proporcionando informação vital sobre mastite, gordura, proteína e lactose para o gerenciamento da qualidade do leite e da saúde da vaca, permitindo uma resposta rápida, auxiliando na produção de leite da mais alta qualidade.
 
-![](https://i.makeagif.com/media/12-08-2017/18ddGE.gif)
+![](https://www.ugaatbouwen.com/sites/default/files/Lely__Lely-Astronaut-A5---Free-pic---Double-side-1024px-%281%29_0.jpg)
 
 # Utilização
